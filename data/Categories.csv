@@ -1,0 +1,21 @@
+Slug,Name,Name Hindi,Kind,Order,Description
+motihari,Motihari,मोतिहारी,city,1,"Motihari and East Champaran news — मोतिहारी और पूर्वी चंपारण की ताज़ा खबरें"
+bettiah,Bettiah,बेतिया,city,2,"Bettiah and West Champaran news — बेतिया और पश्चिमी चंपारण की ताज़ा खबरें"
+sheohar,Sheohar,शिवहर,city,3,"Sheohar news — शिवहर की ताज़ा खबरें"
+raxaul,Raxaul,रक्सौल,city,4,"Raxaul and Indo-Nepal border news — रक्सौल की खबरें"
+narkatiaganj,Narkatiaganj,नरकटियागंज,city,5,"Narkatiaganj news — नरकटियागंज की खबरें"
+bagaha,Bagaha,बगहा,city,6,"Bagaha and Valmiki Nagar news — बगहा की खबरें"
+patna,Patna,पटना,city,20,"Patna news — पटना की ताज़ा खबरें"
+muzaffarpur,Muzaffarpur,मुजफ्फरपुर,city,21,"Muzaffarpur news — मुजफ्फरपुर की ताज़ा खबरें"
+darbhanga,Darbhanga,दरभंगा,city,22,"Darbhanga news — दरभंगा की खबरें"
+gaya,Gaya,गया,city,23,"Gaya news — गया की खबरें"
+bhagalpur,Bhagalpur,भागलपुर,city,24,"Bhagalpur news — भागलपुर की खबरें"
+bihar,Bihar,बिहार,region,30,"Bihar news — बिहार की ताज़ा खबरें"
+desh,India,देश,region,31,National news — देश की बड़ी खबरें
+videsh,World,विदेश,region,32,World news — दुनिया की खबरें
+education-jobs,Education & Jobs,शिक्षा-नौकरी,topic,8,"Exams, results, admissions and jobs"
+crime,Crime,क्राइम,topic,9,Crime news
+politics,Politics,राजनीति,topic,10,Politics news
+business,Business,व्यापार,topic,11,Business and markets
+sports,Sports,खेल,topic,12,Sports news
+entertainment,Entertainment,मनोरंजन,topic,13,Entertainment news

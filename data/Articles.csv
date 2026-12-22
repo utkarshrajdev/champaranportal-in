@@ -1,0 +1,11 @@
+Slug,Title,Summary,Body,Category,Image,Image Alt,Image Caption,Author,Location,Published At,Updated At,Tags,Featured,Breaking,Status,Source
+welcome-to-champaran-portal,नमूना: चम्पारण पोर्टल में आपका स्वागत है,"यह एक नमूना खबर है। Google Sheet की Articles टैब में अपनी खबरें जोड़ें — यह पंक्ति हटा दें।","This is a SAMPLE article showing the layout. Delete it from the Articles tab before going live.
+
+## How to publish
+Add one row per article in the Google Sheet. Leave a blank line between paragraphs. Use ## for a subheading, > for a quote, **bold** for bold and [text](https://link) for links.
+
+> Each article gets its own page, appears in its section, the sitemap, Google News sitemap and RSS feed.",motihari,,,,Champaran Portal,Motihari,2026-12-22 09:00,,"sample",yes,yes,published,
+sample-bettiah-news,नमूना: बेतिया की खबर,"नमूना पंक्ति — बेतिया सेक्शन में खबर ऐसे दिखेगी।","SAMPLE article. Replace with a real article.",bettiah,,,,Champaran Portal,Bettiah,2026-12-21 12:00,,"sample",,,published,
+sample-sheohar-news,नमूना: शिवहर की खबर,"नमूना पंक्ति — शिवहर सेक्शन में खबर ऐसे दिखेगी।","SAMPLE article. Replace with a real article.",sheohar,,,,Champaran Portal,Sheohar,2026-12-21 10:00,,"sample",,,published,
+sample-education-news,नमूना: शिक्षा-नौकरी की खबर,"नमूना पंक्ति — शिक्षा-नौकरी सेक्शन।","SAMPLE article. Replace with a real article.",education-jobs,,,,Champaran Portal,Motihari,2026-12-21 18:00,,"sample",,,published,
+sample-draft,यह ड्राफ्ट है और साइट पर नहीं दिखेगा,,"Rows with Status = draft are skipped.",bihar,,,,,,2026-12-20 10:00,,,,,draft,

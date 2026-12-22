@@ -1,0 +1,10 @@
+{
+  "name": "champaranportal",
+  "private": true,
+  "type": "module",
+  "description": "Champaran Portal news site — static pages generated from a Google Sheet",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs && cd dist && python3 -m http.server 8080"
+  }
+}
